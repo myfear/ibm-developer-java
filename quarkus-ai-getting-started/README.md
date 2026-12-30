@@ -17,6 +17,8 @@ See the article for instructions on how to build and run the application.
 
 The Maven Wrapper (`./mvnw`) is bundled in the repository — no separate Maven installation is needed.
 
+If you used this sample before the upgrade to Maven Wrapper 3.4.0, remove any leftover `.mvn/wrapper/maven-wrapper.jar` from this sample. The new scripts include the installer, and an older JAR can cause a `ClassNotFoundException` for `DistributionInstaller`.
+
 ### Install Java 21
 
 On Linux and Mac, the easiest way to install Java 21 is to first install [SDKMAN!](https://sdkman.io/). You can also use SDKMAN! to install the optional Quarkus CLI, which is used in the tutorial.
